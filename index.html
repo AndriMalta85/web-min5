@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIN 5 Pesisir Selatan — Portal Resmi & PPDB 2026/2027</title>
+    <meta name="description" content="Portal resmi MIN 5 Pesisir Selatan, Jl. Raya Pasar Baru, Kec. Bayang, Kab. Pesisir Selatan, Sumatera Barat.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        madrasah: { 50:'#ecfdf5', 100:'#d1fae5', 500:'#10b981', 600:'#059669', 700:'#047857', 800:'#065f46', 900:'#064e3b' },
+                        pesisir: { 50:'#f0f9ff', 100:'#e0f2fe', 500:'#0ea5e9', 600:'#0284c7', 700:'#0369a1' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient { background: linear-gradient(135deg, #064e3b 0%, #047857 52%, #0284c7 100%); }
+        .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    </style>
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased">
+
+    <div class="bg-madrasah-900 text-emerald-100 text-xs py-2 hidden sm:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center gap-5">
+                <span><i class="fa-solid fa-location-dot text-emerald-400 mr-1.5"></i>Jl. Raya Pasar Baru, Kec. Bayang, Kab. Pesisir Selatan</span>
+                <span><i class="fa-regular fa-envelope text-emerald-400 mr-1.5"></i>MIN5Pessel@gmail.com</span>
+            </div>
+            <span><i class="fa-regular fa-clock text-emerald-400 mr-1.5"></i>Senin–Sabtu: 07.30–13.30 WIB</span>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <a href="#beranda" class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-madrasah-900 p-0.5 flex items-center justify-center overflow-hidden">
+                    <img src="logo-min5.jpg" alt="Logo MIN 5 Pesisir Selatan"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                         class="w-full h-full object-contain rounded-lg">
+                    <span class="hidden text-white font-extrabold text-sm items-center justify-center w-full h-full">M5</span>
+                </div>
+                <div>
+                    <span class="block text-base sm:text-lg font-extrabold text-madrasah-900 leading-tight">MIN 5 Pesisir Selatan</span>
+                    <span class="block text-[11px] font-semibold text-pesisir-700">Kementerian Agama Kab. Pesisir Selatan</span>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-600">
+                <a href="#beranda" class="hover:text-madrasah-600">Beranda</a>
+                <a href="#profil" class="hover:text-madrasah-600">Profil</a>
+                <a href="#direktori" class="hover:text-madrasah-600">Direktori Guru</a>
+                <a href="#ppdb" class="px-4 py-2 rounded-full bg-madrasah-600 text-white hover:bg-madrasah-700">PPDB 2026/2027</a>
+                <a href="#kontak" class="hover:text-madrasah-600">Kontak</a>
+            </nav>
+
+            <button id="menu-btn" class="lg:hidden p-2.5 rounded-lg text-slate-700 hover:bg-slate-100">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1.5">
+            <a href="#beranda" class="mobile-link block px-3 py-2 rounded-lg font-semibold">Beranda</a>
+            <a href="#profil" class="mobile-link block px-3 py-2 rounded-lg font-semibold">Profil</a>
+            <a href="#direktori" class="mobile-link block px-3 py-2 rounded-lg font-semibold">Direktori Guru</a>
+            <a href="#ppdb" class="mobile-link block px-3 py-2 rounded-lg font-semibold text-madrasah-700">PPDB 2026/2027</a>
+            <a href="#kontak" class="mobile-link block px-3 py-2 rounded-lg font-semibold">Kontak</a>
+        </div>
+    </header>
+
+    <section id="beranda" class="hero-gradient text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-5">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-water text-sky-300"></i> Madrasah Ramah Anak • Gudep 02.077 - 02.078
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                    MIN 5 Pesisir Selatan
+                </h1>
+                <p class="text-emerald-50/90 text-base sm:text-lg max-w-2xl">
+                    Portal resmi informasi madrasah, direktori pendidik & tenaga kependidikan, serta pendaftaran peserta didik baru Tahun Pelajaran 2026/2027.
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a id="hero-ppdb-link" href="https://forms.google.com" target="_blank" rel="noopener"
+                       class="px-6 py-3.5 rounded-xl bg-white text-madrasah-800 font-bold shadow-lg hover:bg-emerald-50 transition">
+                        <i class="fa-solid fa-file-signature mr-1.5"></i> Daftar PPDB Online
+                    </a>
+                    <a href="#direktori" class="px-6 py-3.5 rounded-xl bg-white/15 border border-white/30 text-white font-semibold hover:bg-white/25 transition">
+                        Lihat Direktori Guru
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="rounded-2xl overflow-hidden border-4 border-white/25 bg-madrasah-800/50 aspect-[16/10] flex items-center justify-center shadow-2xl">
+                    <img src="gedung-min5.jpg" alt="Gedung MIN 5 Pesisir Selatan"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                         class="w-full h-full object-cover">
+                    <div class="hidden flex-col items-center text-emerald-100 p-6 text-center">
+                        <i class="fa-solid fa-school text-5xl mb-2 opacity-80"></i>
+                        <p class="font-bold">MIN 5 Pesisir Selatan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+            <p class="text-xs font-bold uppercase text-madrasah-700">Kepala Madrasah</p>
+            <h2 class="text-xl font-extrabold text-slate-900 mt-1">Irhamur Kudra, S.Ag</h2>
+            <p class="text-sm text-slate-600 mt-2">NIP: 197207182007011021</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+            <p class="text-xs font-bold uppercase text-pesisir-700">Guru & Tendik</p>
+            <h2 id="total-guru" class="text-xl font-extrabold text-slate-900 mt-1">32 Pegawai</h2>
+            <p class="text-sm text-slate-600 mt-2">PNS, P3K, P3K PW/T.2, GTT, dan PTT</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+            <p class="text-xs font-bold uppercase text-emerald-700">Lokasi</p>
+            <h2 class="text-xl font-extrabold text-slate-900 mt-1">Bayang, Pessel</h2>
+            <p class="text-sm text-slate-600 mt-2">Jl. Raya Pasar Baru, Sumatera Barat</p>
+        </div>
+    </section>
+
+    <section id="direktori" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div>
+                <span class="text-xs font-bold uppercase bg-madrasah-100 text-madrasah-800 px-3 py-1 rounded-full">Direktori Publik</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Data Guru & Pegawai (Disamarkan)</h2>
+                <p class="text-sm text-slate-500 mt-1">Digit akhir NRG, NUPTK, NIP, dan NPK disamarkan dengan <code>xxx</code> demi keamanan data.</p>
+            </div>
+            <div class="flex gap-2">
+                <input id="cari-guru" type="text" oninput="renderGuru()" placeholder="Cari nama / jabatan..."
+                       class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm w-60 focus:outline-none focus:ring-2 focus:ring-madrasah-500">
+                <select id="filter-status" onchange="renderGuru()" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="">Semua Status</option>
+                    <option value="PNS">PNS</option>
+                    <option value="P3K">P3K</option>
+                    <option value="GTT">GTT</option>
+                    <option value="PTT">PTT</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+            <div class="overflow-x-auto max-h-[520px] custom-scroll">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-madrasah-900 text-white sticky top-0">
+                        <tr>
+                            <th class="py-3 px-3 text-center">No</th>
+                            <th class="py-3 px-3">Nama</th>
+                            <th class="py-3 px-3">Pangkat / Gol</th>
+                            <th class="py-3 px-3">NRG</th>
+                            <th class="py-3 px-3">NUPTK</th>
+                            <th class="py-3 px-3">Status</th>
+                            <th class="py-3 px-3">NIP</th>
+                            <th class="py-3 px-3">NPK</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-guru" class="divide-y divide-slate-100"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="ppdb" class="py-16 hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-bold uppercase">PPDB TP 2026/2027</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold">Alur & Berkas Persyaratan Pendaftaran</h2>
+                <ul class="space-y-2 text-sm text-emerald-50">
+                    <li><strong>Berkas Wajib:</strong> FC/Scan Kartu Keluarga (KK) & FC/Scan Akta Kelahiran.</li>
+                    <li><strong>Berkas Pendukung (jika ada):</strong> FC/Scan Kartu PKH, KIP, atau PIP.</li>
+                    <li><strong>Sinkronisasi:</strong> Jawaban form otomatis masuk ke Google Spreadsheet & sheet <code>Rekap_Verifikasi</code>.</li>
+                </ul>
+            </div>
+            <div class="lg:col-span-5 bg-white text-slate-800 rounded-3xl p-6 shadow-2xl space-y-4">
+                <h3 class="font-extrabold text-lg text-slate-900">Formulir & Rekap PPDB</h3>
+                <p class="text-sm text-slate-600">Klik tombol di bawah untuk membuka formulir pendaftaran online (upload berkas KK, Akta, PKH, KIP, PIP).</p>
+                <a id="card-ppdb-link" href="https://forms.google.com" target="_blank" rel="noopener"
+                   class="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl bg-madrasah-600 text-white font-bold hover:bg-madrasah-700 transition">
+                    <i class="fa-solid fa-up-right-from-square"></i> Buka Link Formulir PPDB
+                </a>
+                <a href="https://wa.me/6281363443421?text=Assalamu'alaikum%20Admin%20MIN%205%20Pesisir%20Selatan,%20mohon%20info%20PPDB%202026/2027."
+                   target="_blank" rel="noopener"
+                   class="w-full flex items-center justify-center gap-2 py-3 rounded-xl border border-emerald-600 text-emerald-700 font-bold hover:bg-emerald-50 transition">
+                    <i class="fa-brands fa-whatsapp"></i> Konfirmasi Panitia (WA)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak" class="bg-slate-900 text-slate-300 py-10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; <span id="tahun"></span> MIN 5 Pesisir Selatan • Jl. Raya Pasar Baru, Kec. Bayang</p>
+            <p class="text-slate-400">MIN5Pessel@gmail.com</p>
+        </div>
+    </footer>
+
+    <script>
+        // Ganti dengan link responder Google Form PPDB Anda
+        const LINK_FORM_PPDB = "https://forms.google.com";
+        document.getElementById("hero-ppdb-link").href = LINK_FORM_PPDB;
+        document.getElementById("card-ppdb-link").href = LINK_FORM_PPDB;
+        document.getElementById("tahun").textContent = new Date().getFullYear();
+
+        document.getElementById("menu-btn").addEventListener("click", () => {
+            document.getElementById("mobile-menu").classList.toggle("hidden");
+        });
+        document.querySelectorAll(".mobile-link").forEach(el => {
+            el.addEventListener("click", () => document.getElementById("mobile-menu").classList.add("hidden"));
+        });
+
+        const dataGuru = [
+            { no:1, nama:"Irhamur Kudra, S.Ag", gol:"IV.A", nrg:"-", nuptk:"5543750652300xxx", status:"PNS", nip:"197211122005012xxx", npk:"472582002xxx" },
+            { no:2, nama:"Erlinda, S.Pd.I", gol:"IV.B", nrg:"08028214xxx", nuptk:"0645749652300xxx", status:"PNS", nip:"197103131996032xxx", npk:"471113002xxx" },
+            { no:3, nama:"Eliwarti, S.Pd.I", gol:"IV.B", nrg:"12028212xxx", nuptk:"8546749651210xxx", status:"PNS", nip:"197112141998022xxx", npk:"271534001xxx" },
+            { no:4, nama:"Marsuri, S.Pd.I", gol:"IV.B", nrg:"12237247xxx", nuptk:"1657752654200xxx", status:"PNS", nip:"197403252005012xxx", npk:"274275002xxx" },
+            { no:5, nama:"Gusmayenti, S.Ag", gol:"IV.A", nrg:"08028214xxx", nuptk:"0834753654300xxx", status:"PNS", nip:"197505022007012xxx", npk:"475022001xxx" },
+            { no:6, nama:"Sugihartati, S.Pd.I", gol:"III.D", nrg:"13028219xxx", nuptk:"5061760661300xxx", status:"PNS", nip:"198207292009012xxx", npk:"482259003xxx" },
+            { no:7, nama:"Yulinar, S.Ag", gol:"III.D", nrg:"08028218xxx", nuptk:"9057750652300xxx", status:"PNS", nip:"197207252007012xxx", npk:"872295000xxx" },
+            { no:8, nama:"Erna Yulita, S.Ag", gol:"III.D", nrg:"12235216xxx", nuptk:"4246752654300xxx", status:"PNS", nip:"197409142009012xxx", npk:"674104001xxx" },
+            { no:9, nama:"Yusmarni, S.Pd", gol:"III.D", nrg:"-", nuptk:"0938753655300xxx", status:"PNS", nip:"197506062009012xxx", npk:"475076004xxx" },
+            { no:10, nama:"Nurmis, S.Pd.I", gol:"III.D", nrg:"-", nuptk:"9842745649300xxx", status:"PNS", nip:"196705102006042xxx", npk:"867150001xxx" },
+            { no:11, nama:"Wirdawati, A.Ma", gol:"III.C", nrg:"13028217xxx", nuptk:"4438761662300xxx", status:"PNS", nip:"198301062006042xxx", npk:"883066005xxx" },
+            { no:12, nama:"Ria Wulandari, S.Pd,I", gol:"III.B", nrg:"13235213xxx", nuptk:"9557763665300xxx", status:"PNS", nip:"198512252019032xxx", npk:"685605003xxx" },
+            { no:13, nama:"Fitri Susilawati, S.Pd", gol:"III.A", nrg:"23220220xxx", nuptk:"2557762663300xxx", status:"PNS", nip:"198412252014122xxx", npk:"484635000xxx" },
+            { no:14, nama:"Cici Afriyeni, S.Pd", gol:"III.A", nrg:"-", nuptk:"10302093101xxx", status:"PNS", nip:"200107022025052xxx", npk:"601092004xxx" },
+            { no:15, nama:"Nurfazira, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"10302105189xxx", status:"P3K", nip:"199511202023212xxx", npk:"689034033xxx" },
+            { no:16, nama:"Rhio Arnaldo, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"4336767668120xxx", status:"P3K", nip:"198910042023211xxx", npk:"789454000xxx" },
+            { no:17, nama:"Feramita, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"7933769670220xxx", status:"P3K", nip:"199106012023212xxx", npk:"891061000xxx" },
+            { no:18, nama:"Wasniati, S.Pd.I", gol:"III.A / IX", nrg:"-", nuptk:"2142764666300xxx", status:"P3K", nip:"198608102025212xxx", npk:"086150004xxx" },
+            { no:19, nama:"Vera Gusrianti, S.Pd.AUD", gol:"III.A / IX", nrg:"14021218xxx", nuptk:"6840753656300xxx", status:"P3K", nip:"197508042025212xxx", npk:"275074001xxx" },
+            { no:20, nama:"Ismaleni, S.Pd.I", gol:"III.A / IX", nrg:"-", nuptk:"2439765667220xxx", status:"P3K", nip:"198701072025212xxx", npk:"887027019xxx" },
+            { no:21, nama:"Asdil Manaf, S.Pd.I", gol:"III.A / IX", nrg:"-", nuptk:"6461762664120xxx", status:"P3K", nip:"198411292025211xxx", npk:"984659000xxx" },
+            { no:22, nama:"Deki Ade Putra, S.Pd.I", gol:"III.A / IX", nrg:"-", nuptk:"10302093188xxx", status:"P3K", nip:"198805022025211xxx", npk:"588062020xxx" },
+            { no:23, nama:"Meta Tu Akhya, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"10302116191xxx", status:"P3K", nip:"199505262025212xxx", npk:"091428018xxx" },
+            { no:24, nama:"Winda Novia Sari, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"1455766667210xxx", status:"P3K", nip:"198811232025212xxx", npk:"888633000xxx" },
+            { no:25, nama:"Yuli Andri Malta", gol:"II.A / V", nrg:"-", nuptk:"3047763664110xxx", status:"P3K", nip:"198507152025211xxx", npk:"385135002xxx" },
+            { no:26, nama:"Delima Turasyada, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"10302093199xxx", status:"P3K PW", nip:"199912272025212xxx", npk:"299637006xxx" },
+            { no:27, nama:"Ayu Rahmatika, S.Pd", gol:"III.A / IX", nrg:"-", nuptk:"10307831192xxx", status:"P3K PW", nip:"199201232025212xxx", npk:"692223007xxx" },
+            { no:28, nama:"Zamaun", gol:"II.A / V", nrg:"-", nuptk:"10302093169xxx", status:"P3K T.2", nip:"196912092025211xxx", npk:"-" },
+            { no:29, nama:"Hendri Covermi", gol:"II.A / V", nrg:"-", nuptk:"10302110182xxx", status:"P3K T.2", nip:"198202012025211xxx", npk:"-" },
+            { no:30, nama:"Yudarmen", gol:"II.A / V", nrg:"-", nuptk:"10302093182xxx", status:"P3K PW", nip:"198206072025211xxx", npk:"-" },
+            { no:31, nama:"Tifa Wilma Putri, S.Pd", gol:"-", nrg:"-", nuptk:"10302093101xxx", status:"GTT", nip:"-", npk:"-" },
+            { no:32, nama:"Aujia Irva Yensi, S.Pd", gol:"-", nrg:"-", nuptk:"10302093199xxx", status:"PTT", nip:"-", npk:"-" }
+        ];
+
+        document.getElementById("total-guru").textContent = `${dataGuru.length} Pegawai`;
+
+        function renderGuru() {
+            const q = document.getElementById("cari-guru").value.toLowerCase();
+            const st = document.getElementById("filter-status").value;
+            const rows = dataGuru.filter(g =>
+                (!st || g.status.startsWith(st)) &&
+                (!q || g.nama.toLowerCase().includes(q) || g.status.toLowerCase().includes(q) || g.nip.toLowerCase().includes(q))
+            );
+            document.getElementById("tbody-guru").innerHTML = rows.map(g => `
+                <tr class="hover:bg-slate-50">
+                    <td class="py-2.5 px-3 text-center text-slate-400">${g.no}</td>
+                    <td class="py-2.5 px-3 font-bold text-slate-800">${g.nama}</td>
+                    <td class="py-2.5 px-3">${g.gol}</td>
+                    <td class="py-2.5 px-3 font-mono">${g.nrg}</td>
+                    <td class="py-2.5 px-3 font-mono">${g.nuptk}</td>
+                    <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">${g.status}</span></td>
+                    <td class="py-2.5 px-3 font-mono">${g.nip}</td>
+                    <td class="py-2.5 px-3 font-mono">${g.npk}</td>
+                </tr>
+            `).join("");
+        }
+        renderGuru();
+    </script>
+</body>
+</html>
+```[cite: 2]
