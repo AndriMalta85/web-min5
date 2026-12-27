@@ -271,6 +271,17 @@
     </div>
   </div>
 
+  <!-- MODAL PEMUTAR VIDEO -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="max-w-3xl w-full bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 shadow-2xl">
+      <div class="px-5 py-3.5 bg-slate-950 text-white flex items-center justify-between gap-3">
+        <div id="videoModalTitle" class="font-bold text-sm truncate">Dokumentasi Video</div>
+        <button onclick="closeVideoModal()" class="px-3 py-1 rounded-lg bg-rose-600 hover:bg-rose-700 text-xs font-bold">✕ Tutup</button>
+      </div>
+      <div id="videoModalBody" class="aspect-video w-full bg-black flex items-center justify-center"></div>
+    </div>
+  </div>
+
   <script>
     const STORAGE_KEY = 'min5_pessel_portal_final_v1';
     const AUTH_KEY = 'min5_pessel_admin_auth_final_v1';
@@ -291,6 +302,28 @@
         img.src = unique[idx++];
       };
       tryNext();
+    }
+
+    function getYouTubeId(url) {
+      const m = String(url || '').match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{6,})/);
+      return m ? m[1] : '';
+    }
+
+    function openVideoModal(src, title, isYoutube) {
+      document.getElementById('videoModalTitle').textContent = title || 'Dokumentasi Video';
+      const body = document.getElementById('videoModalBody');
+      if (isYoutube) {
+        const ytId = getYouTubeId(src) || src;
+        body.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1" class="w-full h-full border-0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      } else {
+        body.innerHTML = `<video src="${src}" controls autoplay class="w-full h-full max-h-[75vh]"></video>`;
+      }
+      document.getElementById('videoModal').classList.remove('hidden');
+    }
+
+    function closeVideoModal() {
+      document.getElementById('videoModalBody').innerHTML = '';
+      document.getElementById('videoModal').classList.add('hidden');
     }
 
     function maskLastThree(val) {
@@ -506,13 +539,49 @@
       `).join('');
 
       const galBox = document.getElementById('galeriGrid');
-      galBox.innerHTML = state.gallery.map((g, i) => `
-        <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 relative group">
-          <img id="galImg_${i}" alt="${escapeAttr(g.caption)}" class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
-          <figcaption class="p-3.5 text-sm font-semibold text-white bg-gradient-to-t from-slate-950/90 to-slate-900/70">${escapeHtml(g.caption)}</figcaption>
-        </figure>
-      `).join('');
-      state.gallery.forEach((g, i) => applySmartImage(document.getElementById('galImg_' + i), g.url, ['guru-hero.jpg', 'assets/guru-hero.jpg']));
+      galBox.innerHTML = state.gallery.map((g, i) => {
+        const ytId = getYouTubeId(g.url);
+        const isLocalVideo = !ytId && (String(g.mediaType || '').includes('Video pendek') || String(g.url || '').startsWith('data:video/'));
+        if (ytId) {
+          return `
+            <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 relative group">
+              <div onclick="openVideoModal('${ytId}', ${JSON.stringify(g.caption)}, true)" class="relative cursor-pointer overflow-hidden">
+                <img id="galImg_${i}" alt="${escapeAttr(g.caption)}" class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+                <div class="absolute inset-0 bg-slate-950/35 flex items-center justify-center">
+                  <span class="w-14 h-14 rounded-full bg-rose-600/95 text-white flex items-center justify-center text-xl shadow-lg group-hover:scale-110 transition">▶</span>
+                </div>
+              </div>
+              <figcaption class="p-3.5 text-sm font-semibold text-white bg-gradient-to-t from-slate-950/90 to-slate-900/70 flex items-center justify-between gap-2">
+                <span class="truncate">${escapeHtml(g.caption)}</span>
+                <a href="${escapeAttr(g.url)}" target="_blank" rel="noopener" class="text-[11px] font-bold text-emerald-300 hover:underline shrink-0">YouTube ↗</a>
+              </figcaption>
+            </figure>`;
+        }
+        if (isLocalVideo) {
+          return `
+            <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 relative group">
+              <div onclick="openVideoModal(${JSON.stringify(g.url)}, ${JSON.stringify(g.caption)}, false)" class="relative cursor-pointer overflow-hidden bg-slate-950">
+                <video src="${escapeAttr(g.url)}" class="w-full h-60 object-cover" muted playsinline></video>
+                <div class="absolute inset-0 bg-slate-950/35 flex items-center justify-center">
+                  <span class="w-14 h-14 rounded-full bg-emerald-600/95 text-white flex items-center justify-center text-xl shadow-lg group-hover:scale-110 transition">▶</span>
+                </div>
+              </div>
+              <figcaption class="p-3.5 text-sm font-semibold text-white bg-gradient-to-t from-slate-950/90 to-slate-900/70 truncate">${escapeHtml(g.caption)}</figcaption>
+            </figure>`;
+        }
+        return `
+          <figure class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 relative group">
+            <img id="galImg_${i}" alt="${escapeAttr(g.caption)}" class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+            <figcaption class="p-3.5 text-sm font-semibold text-white bg-gradient-to-t from-slate-950/90 to-slate-900/70">${escapeHtml(g.caption)}</figcaption>
+          </figure>`;
+      }).join('');
+      state.gallery.forEach((g, i) => {
+        const ytId = getYouTubeId(g.url);
+        const imgEl = document.getElementById('galImg_' + i);
+        if (!imgEl) return;
+        const thumb = ytId ? `https://img.youtube.com/vi/${ytId}/hqdefault.jpg` : g.url;
+        applySmartImage(imgEl, thumb, ['guru-hero.jpg', 'assets/guru-hero.jpg']);
+      });
     }
 
     function switchDirTab(tab) {
@@ -714,26 +783,29 @@
 
       let fieldsHtml = '';
       if (arrKey === 'gallery') {
+        const curType = item.mediaType || 'Foto Kegiatan';
         fieldsHtml = `
           <div class="grid md:grid-cols-2 gap-4">
             <label class="text-xs font-bold uppercase text-slate-600">Jenis Media
-              <select id="fmMediaType" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-normal bg-white">
-                <option ${(item.mediaType||'Foto Kegiatan')==='Foto Kegiatan'?'selected':''}>Foto Kegiatan (Upload dari HP/PC)</option>
-                <option ${item.mediaType==='Dokumentasi Video'?'selected':''}>Dokumentasi Video</option>
+              <select id="fmMediaType" onchange="updateGalleryFormMode()" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-normal bg-white">
+                <option value="Foto Kegiatan" ${curType.includes('Foto')?'selected':''}>Foto Kegiatan</option>
+                <option value="Upload URL YouTube" ${curType.includes('YouTube')?'selected':''}>Upload URL YouTube</option>
+                <option value="Video pendek" ${curType.includes('Video')?'selected':''}>Video pendek</option>
               </select>
             </label>
             <label class="text-xs font-bold uppercase text-slate-600">Judul / Keterangan Kegiatan
-              <input id="fmCaption" value="${escapeAttr(item.caption||'')}" placeholder="Contoh: Upacara Bendera & Pelantikan Pramuka" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-normal">
+              <input id="fmCaption" value="${escapeAttr(item.caption||'')}" placeholder="Contoh: Teacher's Day 2026" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-normal">
             </label>
           </div>
           <div class="p-5 rounded-2xl border border-emerald-200 bg-emerald-50/40 space-y-3">
-            <div class="text-xs font-bold text-slate-700">Pilih File Foto (JPG / PNG / WEBP) atau URL/Path</div>
+            <div id="fmMediaHint" class="text-xs font-bold text-slate-700">Pilih File Foto (JPG / PNG / WEBP) atau URL/Path</div>
             <div class="flex flex-wrap items-center gap-3">
-              <label class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold cursor-pointer">
+              <label id="fmFileWrap" class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold cursor-pointer">
                 Pilih File <input id="fmFile" type="file" accept="image/*" onchange="handleFormImageUpload(event)" class="hidden">
               </label>
-              <input id="fmUrl" value="${escapeAttr(item.url||'guru-hero.jpg')}" class="flex-1 min-w-[220px] px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+              <input id="fmUrl" oninput="updateGalleryPreview()" value="${escapeAttr(item.url||'guru-hero.jpg')}" placeholder="Masukkan link YouTube atau path file..." class="flex-1 min-w-[220px] px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
             </div>
+            <div id="fmPreviewBox" class="pt-2"></div>
           </div>`;
       } else if (arrKey === 'news') {
         fieldsHtml = `
@@ -788,12 +860,62 @@
             <button onclick="submitItemForm('${arrKey}', ${isNew ? -1 : editingContext.idx})" class="px-6 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold">+ Simpan &amp; Terbitkan</button>
           </div>
         </div>`;
+      if (arrKey === 'gallery') updateGalleryFormMode();
+    }
+
+    function updateGalleryFormMode() {
+      const sel = document.getElementById('fmMediaType');
+      const hint = document.getElementById('fmMediaHint');
+      const fileWrap = document.getElementById('fmFileWrap');
+      const fileInput = document.getElementById('fmFile');
+      if (!sel || !hint || !fileWrap || !fileInput) return;
+      if (sel.value === 'Upload URL YouTube') {
+        hint.textContent = 'Tempel Link URL YouTube (otomatis menampilkan thumbnail)';
+        fileWrap.classList.add('hidden');
+      } else if (sel.value === 'Video pendek') {
+        hint.textContent = 'Pilih Video Pendek dari HP/PC (MP4/WebM, disarankan < 5 MB)';
+        fileWrap.classList.remove('hidden');
+        fileInput.accept = 'video/*';
+      } else {
+        hint.textContent = 'Pilih File Foto (JPG / PNG / WEBP) atau URL/Path';
+        fileWrap.classList.remove('hidden');
+        fileInput.accept = 'image/*';
+      }
+      updateGalleryPreview();
+    }
+
+    function updateGalleryPreview() {
+      const box = document.getElementById('fmPreviewBox');
+      const urlEl = document.getElementById('fmUrl');
+      if (!box || !urlEl) return;
+      const val = urlEl.value.trim();
+      const ytId = getYouTubeId(val);
+      if (ytId) {
+        box.innerHTML = `<div class="rounded-xl overflow-hidden border border-slate-200 bg-slate-900 max-w-xs relative"><img src="https://img.youtube.com/vi/${ytId}/hqdefault.jpg" class="w-full h-40 object-cover"><span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-bold">Thumbnail YouTube Siap</span></div>`;
+      } else if (val.startsWith('data:video/')) {
+        box.innerHTML = `<video src="${val}" controls class="rounded-xl border border-slate-200 max-w-xs max-h-40"></video>`;
+      } else if (val) {
+        box.innerHTML = `<img src="${escapeAttr(val)}" onerror="this.style.display='none'" class="rounded-xl border border-slate-200 max-w-xs max-h-40 object-cover">`;
+      } else {
+        box.innerHTML = '';
+      }
     }
 
     function handleFormImageUpload(ev) {
       const file = ev.target.files && ev.target.files[0];
       if (!file) return;
-      compressImageFile(file, dataUrl => { fmUrl.value = dataUrl; });
+      const sel = document.getElementById('fmMediaType');
+      if (sel && sel.value === 'Video pendek') {
+        if (file.size > 5 * 1024 * 1024) {
+          alert('Ukuran video terlalu besar (maksimal 5 MB untuk penyimpanan lokal browser). Untuk video lebih besar, gunakan pilihan Upload URL YouTube.');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => { fmUrl.value = reader.result; updateGalleryPreview(); };
+        reader.readAsDataURL(file);
+        return;
+      }
+      compressImageFile(file, dataUrl => { fmUrl.value = dataUrl; updateGalleryPreview(); });
     }
 
     function submitItemForm(arrKey, idx) {
