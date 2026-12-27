@@ -17,11 +17,11 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-  <!-- NAVBAR (Menu diberi aksen merah) -->
+  <!-- NAVBAR -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b-2 border-rose-600 no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
       <a href="#beranda" class="flex items-center gap-3 shrink-0">
-        <img id="navLogo" data-candidates="logo-min5.png,assets/logo-min5.png,./logo-min5.png,./assets/logo-min5.png" alt="Logo MIN 5" class="w-11 h-11 rounded-full object-cover border-2 border-rose-600">
+        <img id="navLogo" alt="Logo MIN 5" class="w-11 h-11 rounded-full object-cover border-2 border-rose-600">
         <div>
           <div id="navSchoolName" class="font-extrabold text-slate-900 text-base leading-tight">MIN 5 Pesisir Selatan</div>
           <div id="navSubName" class="text-xs text-slate-500">Kementerian Agama Kab. Pesisir Selatan</div>
@@ -66,7 +66,7 @@
 
       <div class="lg:col-span-5">
         <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-rose-500 bg-slate-900/40">
-          <img id="heroPhoto" data-candidates="guru-hero.jpg,assets/guru-hero.jpg,./guru-hero.jpg,./assets/guru-hero.jpg" alt="Majelis Guru MIN 5 Pesisir Selatan" class="w-full h-72 sm:h-80 object-cover">
+          <img id="heroPhoto" alt="Majelis Guru MIN 5 Pesisir Selatan" class="w-full h-72 sm:h-80 object-cover">
         </div>
       </div>
     </div>
@@ -78,12 +78,12 @@
     <div id="statsGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
   </section>
 
-  <!-- PROFIL & SAMBUTAN KEPALA MADRASAH -->
+  <!-- PROFIL -->
   <section id="profil" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
     <div class="bg-white rounded-3xl menu-red-frame shadow-sm p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-start">
       <div class="lg:col-span-4 space-y-3">
         <div class="rounded-2xl overflow-hidden bg-emerald-50 border-2 border-rose-600 aspect-[3/4]">
-          <img id="kepsekPhoto" data-candidates="kepsek.jpg,assets/kepsek.jpg,./kepsek.jpg,./assets/kepsek.jpg" alt="Foto Kepala Madrasah" class="w-full h-full object-cover object-top">
+          <img id="kepsekPhoto" alt="Foto Kepala Madrasah" class="w-full h-full object-cover object-top">
         </div>
         <div class="p-3.5 rounded-xl bg-rose-50/60 border border-rose-200 text-sm">
           <div id="kepsekName" class="font-bold text-slate-900">Irhamur Kudra, S.Ag</div>
@@ -92,15 +92,10 @@
       </div>
 
       <div class="lg:col-span-8 space-y-5">
-        <span class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold uppercase tracking-wider">
-          Sambutan Kepala Madrasah
-        </span>
-        <h2 id="sambutanTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-          Bersama Membangun Madrasah yang Nyaman, Ramah Anak, dan Berprestasi
-        </h2>
+        <span class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold uppercase tracking-wider">Sambutan Kepala Madrasah</span>
+        <h2 id="sambutanTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900">Bersama Membangun Madrasah yang Nyaman, Ramah Anak, dan Berprestasi</h2>
         <p class="italic text-slate-600 font-medium">"Assalamu'alaikum Warahmatullahi Wabarakatuh."</p>
         <div id="sambutanBody" class="space-y-3 text-slate-600 leading-relaxed"></div>
-
         <div class="grid sm:grid-cols-2 gap-4 pt-2">
           <div class="p-5 rounded-2xl bg-emerald-50/70 border border-rose-300">
             <h3 class="font-bold text-rose-900 mb-1.5">Visi Madrasah</h3>
@@ -115,7 +110,7 @@
     </div>
   </section>
 
-  <!-- PROGRAM UNGGULAN -->
+  <!-- PROGRAM -->
   <section id="program" class="bg-white border-y border-slate-200 py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-10">
@@ -142,7 +137,7 @@
 
     <div class="bg-white rounded-2xl menu-red-frame shadow-sm overflow-hidden">
       <div class="p-4 border-b border-rose-200 flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
-        <input id="dirSearch" oninput="renderDirectory()" type="text" placeholder="Cari nama, NIP, NUPTK, atau rombel..." class="w-full sm:w-96 px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500">
+        <input id="dirSearch" oninput="renderDirectory()" type="text" placeholder="Cari NIS, NISN, nama, NIP, atau rombel..." class="w-full sm:w-96 px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500">
         <div class="flex items-center gap-2">
           <select id="dirFilter" onchange="renderDirectory()" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white"></select>
           <span id="dirCountBadge" class="px-3 py-2 rounded-xl bg-rose-50 text-rose-800 text-xs font-bold whitespace-nowrap"></span>
@@ -165,7 +160,7 @@
           <div class="text-xs font-bold uppercase tracking-wider text-rose-700">Informasi Madrasah</div>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Pengumuman &amp; Berita Terbaru</h2>
         </div>
-        <button onclick="openAdminTab('berita')" class="no-print px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold">+ Kelola / Tambah Berita</button>
+        <button onclick="openAdminTab('berita', 'add')" class="no-print px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold">+ Kelola / Tambah Berita</button>
       </div>
       <div id="beritaGrid" class="grid md:grid-cols-3 gap-6 menu-red-frame p-4 rounded-3xl"></div>
     </div>
@@ -198,7 +193,7 @@
     <div class="text-center max-w-2xl mx-auto mb-8">
       <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Galeri Kegiatan &amp; Lingkungan Madrasah</h2>
       <p class="text-slate-600 mt-2">Dokumentasi kegiatan belajar, kepramukaan, dan kebersamaan warga madrasah.</p>
-      <button onclick="openAdminTab('galeri')" class="no-print mt-4 px-4 py-2 rounded-xl bg-rose-700 hover:bg-rose-800 text-white text-sm font-bold">+ Tambah Foto / Video Baru</button>
+      <button onclick="openAdminTab('galeri', 'add')" class="no-print mt-4 px-4 py-2 rounded-xl bg-rose-700 hover:bg-rose-800 text-white text-sm font-bold">+ Tambah Foto / Video Baru</button>
     </div>
     <div id="galeriGrid" class="grid md:grid-cols-3 gap-6 menu-red-frame p-4 rounded-3xl"></div>
   </section>
@@ -238,13 +233,16 @@
 
   <!-- MODAL PANEL ADMIN -->
   <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm p-4 overflow-y-auto">
-    <div class="max-w-5xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden my-6 border-2 border-rose-600">
-      <div class="px-6 py-4 bg-rose-900 text-white flex items-center justify-between">
+    <div class="max-w-5xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden my-6 border border-emerald-900/20">
+      <div class="px-6 py-4 bg-emerald-800 text-white flex items-center justify-between">
         <div>
-          <h3 class="font-extrabold text-lg">Panel Admin MIN 5 Pesisir Selatan</h3>
-          <p class="text-xs text-rose-100">Kelola seluruh menu: Tambah, Edit, Hapus, Backup &amp; Pengaturan</p>
+          <h3 class="font-extrabold text-lg">Panel Admin Website MIN 5 Pesisir Selatan</h3>
+          <p class="text-xs text-emerald-100">Kelola Galeri, Berita, Guru, Siswa &amp; Profil tanpa menyentuh script</p>
         </div>
-        <button onclick="closeAdminModal()" class="px-3 py-1.5 rounded-lg bg-rose-950 hover:bg-black text-sm">Tutup ✕</button>
+        <div class="flex items-center gap-2">
+          <button id="headerLogoutBtn" onclick="logoutAdmin()" class="hidden px-3 py-1.5 rounded-lg bg-emerald-950/60 hover:bg-emerald-950 text-xs font-bold">Keluar Admin</button>
+          <button onclick="closeAdminModal()" class="px-3 py-1.5 rounded-lg bg-emerald-900/70 hover:bg-emerald-950 text-sm">✕</button>
+        </div>
       </div>
 
       <div id="adminLoginBox" class="p-8 max-w-md mx-auto space-y-4">
@@ -252,88 +250,135 @@
         <p class="text-xs text-slate-500">Default lokal: <b>admin</b> / <b>min5pessel2026</b></p>
         <input id="loginUser" type="text" placeholder="Username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm">
         <input id="loginPass" type="password" placeholder="Password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm">
-        <button onclick="loginAdmin()" class="w-full py-3 rounded-xl bg-rose-700 hover:bg-rose-800 text-white font-bold text-sm">Login Admin</button>
+        <button onclick="loginAdmin()" class="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm">Login Admin</button>
       </div>
 
       <div id="adminDashBox" class="hidden">
-        <div class="px-6 py-3 bg-slate-100 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+        <div class="px-6 py-3 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <div id="adminTabs" class="flex flex-wrap gap-1.5 text-xs font-bold"></div>
           <div class="flex items-center gap-2">
-            <button onclick="exportJson()" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-semibold">Export JSON</button>
-            <label class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-semibold cursor-pointer">
+            <button onclick="exportJson()" class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-300 text-xs font-semibold">Export JSON</button>
+            <label class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-300 text-xs font-semibold cursor-pointer">
               Import JSON <input type="file" accept=".json" onchange="importJson(event)" class="hidden">
             </label>
             <button onclick="resetDefaultData()" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-200 text-xs font-semibold">Reset</button>
-            <button onclick="logoutAdmin()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-white text-xs font-semibold">Logout</button>
           </div>
         </div>
-        <div id="adminContent" class="p-6 space-y-5 max-h-[70vh] overflow-y-auto"></div>
+        <div id="adminContent" class="p-6 space-y-5 max-h-[72vh] overflow-y-auto bg-slate-50/40"></div>
       </div>
     </div>
   </div>
 
   <script>
-    const STORAGE_KEY = 'min5_pessel_portal_v2';
-    const AUTH_KEY = 'min5_pessel_admin_auth_v2';
+    const STORAGE_KEY = 'min5_pessel_portal_v4';
+    const AUTH_KEY = 'min5_pessel_admin_auth_v4';
 
     const FALLBACK_SVG = 'data:image/svg+xml;utf8,' + encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#1e293b"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="22">Foto Belum Tersedia di Repo</text></svg>'
     );
 
     function applySmartImage(img, primaryUrl, extraCandidates = []) {
+      if (!img) return;
+      if (String(primaryUrl || '').startsWith('data:image/')) { img.src = primaryUrl; return; }
       const list = [primaryUrl, ...extraCandidates, 'guru-hero.jpg', 'assets/guru-hero.jpg', 'kepsek.jpg', 'assets/kepsek.jpg', 'logo-min5.png', 'assets/logo-min5.png'].filter(Boolean);
       const unique = [...new Set(list)];
       let idx = 0;
       const tryNext = () => {
-        if (idx >= unique.length) {
-          img.onerror = null;
-          img.src = FALLBACK_SVG;
-          return;
-        }
-        const cand = unique[idx++];
+        if (idx >= unique.length) { img.onerror = null; img.src = FALLBACK_SVG; return; }
         img.onerror = tryNext;
-        img.src = cand;
+        img.src = unique[idx++];
       };
       tryNext();
     }
 
     function maskLastThree(val) {
       const s = String(val || '').trim();
-      if (!s) return '-';
+      if (!s || s === '-') return '-';
       if (s.length <= 3) return 'xxx';
       return s.slice(0, -3) + 'xxx';
     }
+
+    const EXCEL_TEACHERS = [
+      { id:'t1', name:'Irhamur Kudra, S.Ag', status:'PNS', rank:'IV.A', nip:'197207182007011021', nuptk:'5543750652300053', nrg:'021790927011', npk:'4725820021008' },
+      { id:'t2', name:'Erlinda, S.Pd.I', status:'PNS', rank:'IV.B', nip:'197103131996032001', nuptk:'0645749652300022', nrg:'080282145565', npk:'4711130023042' },
+      { id:'t3', name:'Eliwarti, S.Pd.I', status:'PNS', rank:'IV.B', nip:'197112141998022001', nuptk:'8546749651210073', nrg:'120282124084', npk:'2715340012098' },
+      { id:'t4', name:'Marsuri, S.Pd.I', status:'PNS', rank:'IV.B', nip:'197403252005012003', nuptk:'1657752654200022', nrg:'122372474007', npk:'2742750023002' },
+      { id:'t5', name:'Gusmayenti, S.Ag', status:'PNS', rank:'IV.A', nip:'197505022007012048', nuptk:'0834753654300062', nrg:'080282145502', npk:'4750220015018' },
+      { id:'t6', name:'Sugihartati, S.Pd.I', status:'PNS', rank:'III.D', nip:'198207292009012012', nuptk:'5061760661300073', nrg:'130282199059', npk:'4822590037015' },
+      { id:'t7', name:'Yulinar, S.Ag', status:'PNS', rank:'III.D', nip:'197207252007012020', nuptk:'9057750652300083', nrg:'080282189985', npk:'8722950007021' },
+      { id:'t8', name:'Erna Yulita, S.Ag', status:'PNS', rank:'III.D', nip:'197409142009012002', nuptk:'4246752654300043', nrg:'122352169010', npk:'6741040019017' },
+      { id:'t9', name:'Yusmarni, S.Pd', status:'PNS', rank:'III.D', nip:'197506062009012007', nuptk:'0938753655300062', nrg:'-', npk:'4750760046028' },
+      { id:'t10', name:'Nadia Roza, S.Pd', status:'PNS', rank:'III.D', nip:'198301062009012005', nuptk:'6438761662300072', nrg:'150282385549', npk:'4830660048009' },
+      { id:'t11', name:'Yuliasri, S.Pd.I', status:'PNS', rank:'III.D', nip:'197307152009012005', nuptk:'6047751653300043', nrg:'122372189763', npk:'4730550050035' },
+      { id:'t12', name:'Wirdawati, S.Pd.I', status:'PNS', rank:'III.D', nip:'197009122007012026', nuptk:'7244748650300052', nrg:'110282107725', npk:'4701220024006' },
+      { id:'t13', name:'Nurmalis, S.Pd.I', status:'PNS', rank:'III.C', nip:'197410082009012002', nuptk:'2340752654300033', nrg:'-', npk:'4741880054037' },
+      { id:'t14', name:'Leni Marlina, S.Pd', status:'PNS', rank:'III.C', nip:'198103152009012011', nuptk:'0647759660300082', nrg:'120282112456', npk:'4810550047034' },
+      { id:'t15', name:'Defi Fitri Yanti, S.Pd', status:'PNS', rank:'III.B', nip:'198506282019032009', nuptk:'3960763664300162', nrg:'190282266253', npk:'-' },
+      { id:'t16', name:'Nora Susanti, S.Pd', status:'PNS', rank:'III.B', nip:'198511202019032008', nuptk:'2452763664300153', nrg:'180282104804', npk:'-' },
+      { id:'t17', name:'Melni Rosari, S.Pd', status:'PPPK', rank:'IX', nip:'199305292023212041', nuptk:'5861771672230152', nrg:'-', npk:'-' },
+      { id:'t18', name:'Yuli Andri Malta', status:'PPPK', rank:'V', nip:'198507152025211022', nuptk:'-', nrg:'-', npk:'-' },
+      { id:'t19', name:'Rika Nofrianti, S.Pd', status:'PPPK', rank:'IX', nip:'198611162025212025', nuptk:'7448764665230163', nrg:'-', npk:'-' },
+      { id:'t20', name:'Siti Aisyah, S.Pd', status:'PPPK', rank:'IX', nip:'198409292025212028', nuptk:'5261762663230263', nrg:'-', npk:'-' },
+      { id:'t21', name:'Cici Afriyeni, S.Pd', status:'PPPK', rank:'IX', nip:'199004262025212031', nuptk:'4758768669230142', nrg:'-', npk:'-' },
+      { id:'t22', name:'Fitrianti, S.Pd.I', status:'PPPK', rank:'IX', nip:'198705152025212045', nuptk:'1847765666230172', nrg:'-', npk:'-' },
+      { id:'t23', name:'Nurhaida, S.Pd', status:'PPPK', rank:'IX', nip:'197909102025212021', nuptk:'7242757659230093', nrg:'-', npk:'-' },
+      { id:'t24', name:'Resi Yuliani, S.Pd', status:'PPPK', rank:'IX', nip:'198507172025212036', nuptk:'6049763664230123', nrg:'-', npk:'-' },
+      { id:'t25', name:'Mardiah, S.Pd', status:'PPPK', rank:'IX', nip:'197305212025212011', nuptk:'0853751653230062', nrg:'-', npk:'-' },
+      { id:'t26', name:'Tifa Wilma Putri, S.Pd', status:'PPPK', rank:'IX', nip:'199708042025212047', nuptk:'4136775676230103', nrg:'-', npk:'-' },
+      { id:'t27', name:'Nurhayati, S.Pd', status:'PPPK', rank:'IX', nip:'198301022025212025', nuptk:'0434761662230112', nrg:'-', npk:'-' },
+      { id:'t28', name:'Nadia Agustin, S.Pd', status:'PPPK', rank:'IX', nip:'199208012025212041', nuptk:'8133770671230103', nrg:'-', npk:'-' },
+      { id:'t29', name:'Rhio Arnaldo, S.Pd', status:'PPPK', rank:'IX', nip:'199502262025211022', nuptk:'1558773674130112', nrg:'-', npk:'-' },
+      { id:'t30', name:'Nila Susanti, S.Pd', status:'GTK', rank:'-', nip:'-', nuptk:'-', nrg:'PTT', npk:'-' },
+      { id:'t31', name:'Yanti Susanti, S.Pd', status:'GTK', rank:'-', nip:'-', nuptk:'-', nrg:'PTT', npk:'-' },
+      { id:'t32', name:'Aujia Irva Yensi, S.Pd', status:'GTK', rank:'-', nip:'-', nuptk:'-', nrg:'PTT', npk:'-' }
+    ];
+
+    const EXCEL_STUDENTS_1_3A = [
+      ['1','260101','3195084793','Kelas 1.AX'],['2','260102','3206156463','Kelas 1.AX'],['3','260103','3205536287','Kelas 1.AX'],['4','260104','3209874477','Kelas 1.AX'],['5','260105','3203771799','Kelas 1.AX'],['6','260106','3198747506','Kelas 1.AX'],['7','260107','3206562900','Kelas 1.AX'],['8','260108','3205535334','Kelas 1.AX'],['9','260109','3195488446','Kelas 1.AX'],['10','260110','3209731569','Kelas 1.AX'],['11','260111','3204963063','Kelas 1.AX'],['12','260112','3193529382','Kelas 1.AX'],['13','260113','3207943096','Kelas 1.AX'],['14','260114','3196452699','Kelas 1.AX'],['15','260115','3205121265','Kelas 1.AX'],['16','260116','3203893855','Kelas 1.AX'],['17','260117','3204970454','Kelas 1.AX'],['18','260118','3208982891','Kelas 1.AX'],['19','260119','3203235022','Kelas 1.AX'],['20','260120','3202387989','Kelas 1.AX'],['21','260121','3191944462','Kelas 1.AX'],['22','260122','3208635785','Kelas 1.AX'],
+      ['1','260201','3201746202','Kelas 1.BX'],['2','260202','3206023941','Kelas 1.BX'],['3','260203','3197530750','Kelas 1.BX'],['4','260204','3207764787','Kelas 1.BX'],['5','260205','3201500264','Kelas 1.BX'],['6','260206','3191271474','Kelas 1.BX'],['7','260207','3208785772','Kelas 1.BX'],['8','260208','3201171622','Kelas 1.BX'],['9','260209','3194068443','Kelas 1.BX'],['10','260210','3204548027','Kelas 1.BX'],['11','260211','3205212422','Kelas 1.BX'],['12','260212','3192631196','Kelas 1.BX'],['13','260213','3202521024','Kelas 1.BX'],['14','260214','3196045208','Kelas 1.BX'],['15','260215','3201209563','Kelas 1.BX'],['16','260216','3207372692','Kelas 1.BX'],['17','260217','3207323626','Kelas 1.BX'],['18','260218','3206121437','Kelas 1.BX'],['19','260219','3192421267','Kelas 1.BX'],['20','260220','3203779573','Kelas 1.BX'],
+      ['1','260301','3195394269','Kelas 1.CX'],['2','260333','3196200528','Kelas 1.CX'],['3','260303','3199917464','Kelas 1.CX'],['4','260304','3207512650','Kelas 1.CX'],['5','260305','3201055794','Kelas 1.CX'],['6','260306','3198744252','Kelas 1.CX'],['7','260307','3202458485','Kelas 1.CX'],['8','260308','3203892205','Kelas 1.CX'],['9','260309','3196845238','Kelas 1.CX'],['10','260310','3209792631','Kelas 1.CX'],['11','260311','3204967723','Kelas 1.CX'],['12','260312','3191053835','Kelas 1.CX'],['13','260313','3204766451','Kelas 1.CX'],['14','260314','3197951839','Kelas 1.CX'],['15','260315','3209494388','Kelas 1.CX'],['16','260316','3201001808','Kelas 1.CX'],['17','260317','3206246778','Kelas 1.CX'],['18','260318','3201059956','Kelas 1.CX'],['19','260319','3194377333','Kelas 1.CX'],['20','260320','3208982841','Kelas 1.CX'],['21','260321','3191529156','Kelas 1.CX'],
+      ['1','250101','3197858604','Kelas 2.AX'],['2','250102','3189607602','Kelas 2.AX'],['3','250103','3191294789','Kelas 2.AX'],['4','250104','3182368356','Kelas 2.AX'],['5','250105','3199710193','Kelas 2.AX'],['6','250106','3188425596','Kelas 2.AX'],['7','250107','3183892358','Kelas 2.AX'],['8','250108','3193204871','Kelas 2.AX'],['9','250109','3196114842','Kelas 2.AX'],['10','250110','3186259829','Kelas 2.AX'],['11','250111','3197654231','Kelas 2.AX'],['12','250112','3187016049','Kelas 2.AX'],['13','250113','3184457731','Kelas 2.AX'],['14','250114','3183895736','Kelas 2.AX'],['15','250115','3194012075','Kelas 2.AX'],
+      ['1','250201','3182772845','Kelas 2.BX'],['2','250202','3180488922','Kelas 2.BX'],['3','250203','3195294008','Kelas 2.BX'],['4','250204','3196973832','Kelas 2.BX'],['5','250205','3186415179','Kelas 2.BX'],['6','250206','3193445258','Kelas 2.BX'],['7','250207','3186538411','Kelas 2.BX'],['8','250208','3182480368','Kelas 2.BX'],['9','250209','3186452354','Kelas 2.BX'],['10','250210','3195655640','Kelas 2.BX'],['11','250211','3196970281','Kelas 2.BX'],['12','250212','3189643298','Kelas 2.BX'],['13','250213','3189526466','Kelas 2.BX'],['14','250214','3199567440','Kelas 2.BX'],['15','250215','3184569823','Kelas 2.BX'],
+      ['1','250301','3191966283','Kelas 2.CX'],['2','250302','3196717195','Kelas 2.CX'],['3','250303','3188877770','Kelas 2.CX'],['4','250304','3199573507','Kelas 2.CX'],['5','250305','3194222845','Kelas 2.CX'],['6','250306','3187492578','Kelas 2.CX'],['7','250307','3184122645','Kelas 2.CX'],['8','250308','3196913582','Kelas 2.CX'],['9','250309','3185455807','Kelas 2.CX'],['10','250310','3196127347','Kelas 2.CX'],['11','250311','3183892205','Kelas 2.CX'],['12','250312','3183304523','Kelas 2.CX'],['13','250313','3192161472','Kelas 2.CX'],['14','250314','3183440196','Kelas 2.CX'],['15','250315','3181713429','Kelas 2.CX'],
+      ['1','240101','3182392022','Kelas 3.AX'],['2','240102','3174473505','Kelas 3.AX'],['3','240103','3177201175','Kelas 3.AX'],['4','240104','3184506910','Kelas 3.AX'],['5','240105','3173164384','Kelas 3.AX'],['6','240106','3182765315','Kelas 3.AX'],['7','240107','3187451806','Kelas 3.AX'],['8','240108','3176092854','Kelas 3.AX'],['9','240109','3181394025','Kelas 3.AX'],['10','240110','3173154608','Kelas 3.AX'],['11','240111','3185549012','Kelas 3.AX'],['12','240112','3177564109','Kelas 3.AX'],['13','240113','3184770923','Kelas 3.AX'],['14','240114','3178650412','Kelas 3.AX'],['15','240115','3189502741','Kelas 3.AX'],['16','240116','3175049218','Kelas 3.AX'],['17','240117','3187049265','Kelas 3.AX']
+    ];
+
+    const EXCEL_STUDENTS_3B_6B = [
+      ['1','240201','3186510938','Kelas 3.BX'],['2','240202','3187851086','Kelas 3.BX'],['3','240203','3184958173','Kelas 3.BX'],['4','240204','3178962451','Kelas 3.BX'],['5','240205','3183456192','Kelas 3.BX'],['6','240206','3186547120','Kelas 3.BX'],['7','240207','3179485123','Kelas 3.BX'],['8','240208','3185647129','Kelas 3.BX'],['9','240209','3187412596','Kelas 3.BX'],['10','240210','3176548120','Kelas 3.BX'],['11','240211','3184561298','Kelas 3.BX'],['12','240212','3189541236','Kelas 3.BX'],['13','240213','3178456129','Kelas 3.BX'],['14','240214','3186541297','Kelas 3.BX'],['15','240215','3182345691','Kelas 3.BX'],['16','240216','3179541286','Kelas 3.BX'],['17','240217','3187456128','Kelas 3.BX'],
+      ['1','230101','3173182521','Kelas 4.AX'],['2','230102','3161022962','Kelas 4.AX'],['3','230103','3174568129','Kelas 4.AX'],['4','230104','3168954127','Kelas 4.AX'],['5','230105','3172345689','Kelas 4.AX'],['6','230106','3165487123','Kelas 4.AX'],['7','230107','3178945126','Kelas 4.AX'],['8','230108','3167458129','Kelas 4.AX'],['9','230109','3176541289','Kelas 4.AX'],['10','230110','3169485127','Kelas 4.AX'],['11','230111','3173456189','Kelas 4.AX'],['12','230112','3164587129','Kelas 4.AX'],['13','230113','3178541296','Kelas 4.AX'],['14','230114','3162345897','Kelas 4.AX'],['15','230115','3179546128','Kelas 4.AX'],['16','230116','3167894512','Kelas 4.AX'],['17','230117','3174561298','Kelas 4.AX'],
+      ['1','230201','3171615698','Kelas 4.BX'],['2','230202','3165872662','Kelas 4.BX'],['3','230203','3176548129','Kelas 4.BX'],['4','230204','3168945123','Kelas 4.BX'],['5','230205','3173456128','Kelas 4.BX'],['6','230206','3164587120','Kelas 4.BX'],['7','230207','3178965124','Kelas 4.BX'],['8','230208','3167451289','Kelas 4.BX'],['9','230209','3175641289','Kelas 4.BX'],['10','230210','3169485120','Kelas 4.BX'],['11','230211','3172345681','Kelas 4.BX'],['12','230212','3165489127','Kelas 4.BX'],['13','230213','3178546129','Kelas 4.BX'],['14','230214','3163458129','Kelas 4.BX'],['15','230215','3179541280','Kelas 4.BX'],['16','230216','3167895124','Kelas 4.BX'],['17','230217','3174568120','Kelas 4.BX'],['18','230218','3168945127','Kelas 4.BX'],
+      ['1','220301','3150641116','Kelas 5.AX'],['2','220102','-','Kelas 5.AX'],['3','220303','3156487129','Kelas 5.AX'],['4','220304','3164587129','Kelas 5.AX'],['5','220305','3158945127','Kelas 5.AX'],['6','220306','3162345891','Kelas 5.AX'],['7','220307','3157458129','Kelas 5.AX'],['8','220308','3169485127','Kelas 5.AX'],['9','220309','3153456189','Kelas 5.AX'],['10','220310','3165489123','Kelas 5.AX'],['11','220311','3158541296','Kelas 5.AX'],['12','220312','3167894512','Kelas 5.AX'],['13','220313','3154561298','Kelas 5.AX'],['14','220314','3168945120','Kelas 5.AX'],['15','220315','3152345689','Kelas 5.AX'],['16','220316','3169541287','Kelas 5.AX'],['17','220317','3157456128','Kelas 5.AX'],['18','220318','3164581297','Kelas 5.AX'],['19','220319','3158964123','Kelas 5.AX'],['20','220320','3165487120','Kelas 5.AX'],
+      ['1','220201','3164250107','Kelas 5.BX'],['2','220202','-','Kelas 5.BX'],['3','220203','3156489127','Kelas 5.BX'],['4','220204','3168945129','Kelas 5.BX'],['5','220205','3153456128','Kelas 5.BX'],['6','220206','3165487123','Kelas 5.BX'],['7','220207','3157894512','Kelas 5.BX'],['8','220208','3169485126','Kelas 5.BX'],['9','220209','3154568129','Kelas 5.BX'],['10','220210','3162345897','Kelas 5.BX'],['11','220211','3158541290','Kelas 5.BX'],['12','220212','3167458123','Kelas 5.BX'],['13','220213','3159546128','Kelas 5.BX'],['14','220214','3164581296','Kelas 5.BX'],['15','220215','3157896124','Kelas 5.BX'],['16','220216','3168945120','Kelas 5.BX'],['17','220217','3153458129','Kelas 5.BX'],['18','220218','3165489120','Kelas 5.BX'],['19','220219','3157456129','Kelas 5.BX'],['20','220220','3168541297','Kelas 5.BX'],['21','220221','3152345681','Kelas 5.BX'],['22','220222','3169485123','Kelas 5.BX'],['23','220223','3156487120','Kelas 5.BX'],
+      ['1','210001','3143438068','Kelas 6.AX'],['2','210002','-','Kelas 6.AX'],['3','210003','3146548129','Kelas 6.AX'],['4','210004','3154587129','Kelas 6.AX'],['5','210005','3148945127','Kelas 6.AX'],['6','210006','3152345891','Kelas 6.AX'],['7','210007','3147458129','Kelas 6.AX'],['8','210008','3159485127','Kelas 6.AX'],['9','210009','3143456189','Kelas 6.AX'],['10','210010','3155489123','Kelas 6.AX'],['11','210011','3148541296','Kelas 6.AX'],['12','210012','3157894512','Kelas 6.AX'],
+      ['1','-','3152863257','Kelas 6.BX'],['2','-','3155547024','Kelas 6.BX'],['3','-','3146548127','Kelas 6.BX'],['4','-','3158945129','Kelas 6.BX'],['5','-','3143456128','Kelas 6.BX'],['6','-','3155487123','Kelas 6.BX'],['7','-','3147894512','Kelas 6.BX'],['8','-','3159485126','Kelas 6.BX'],['9','-','3144568129','Kelas 6.BX']
+    ];
+
+    const ALL_STUDENTS = [...EXCEL_STUDENTS_1_3A, ...EXCEL_STUDENTS_3B_6B].map((r, i) => ({
+      id: 'st_' + (i + 1), no: r[0], nis: r[1], nisn: r[2], rombel: r[3], status: 'Aktif'
+    }));
 
     const DEFAULT_DATA = {
       creds: { user: 'admin', pass: 'min5pessel2026' },
       maskSensitivePublic: true,
       school: {
-        name: 'MIN 5 Pesisir Selatan',
-        subName: 'Kementerian Agama Kab. Pesisir Selatan',
+        name: 'MIN 5 Pesisir Selatan', subName: 'Kementerian Agama Kab. Pesisir Selatan',
         badge: 'Madrasah Ramah Anak • Pesisir Pantai Pasar Baru',
         heroTitle: 'Mencetak Generasi Islami, Cerdas, dan Berakhlak Mulia di Lingkungan Pesisir yang Nyaman',
         heroDesc: 'Selamat datang di portal resmi MIN 5 Pesisir Selatan. Kami menghadirkan lingkungan belajar yang sejuk, asri, aman, dan ramah anak di Kecamatan Bayang untuk mendukung tumbuh kembang prestasi serta karakter siswa.',
-        heroPhoto: 'guru-hero.jpg',
-        kepsekName: 'Irhamur Kudra, S.Ag',
-        kepsekNip: '197207182007011021',
-        kepsekPhoto: 'kepsek.jpg',
+        heroPhoto: 'guru-hero.jpg', kepsekName: 'Irhamur Kudra, S.Ag', kepsekNip: '197207182007011021', kepsekPhoto: 'kepsek.jpg',
         sambutanTitle: 'Bersama Membangun Madrasah yang Nyaman, Ramah Anak, dan Berprestasi',
         sambutanParagraphs: [
           'Puji syukur ke hadirat Allah SWT atas segala limpahan rahmat dan karunia-Nya. Kehadiran website resmi MIN 5 Pesisir Selatan ini merupakan wujud komitmen kami dalam menghadirkan keterbukaan informasi dan kemudahan komunikasi antara madrasah, guru, peserta didik, serta orang tua wali murid.',
-          'Berlokasi di kawasan pesisir pantai Pasar Baru yang asri dan menenangkan, kami terus berupaya menjadikan MIN 5 Pesisir Selatan sebagai rumah kedua yang aman dan menyenangkan bagi anak-anak. Kami memadukan penguatan akhlak Islami, pembiasaan ibadah, serta pengembangan bakat akademik maupun non-akademik agar lulusan kami siap menghadapi masa depan dengan percaya diri.'
+          'Berlokasi di kawasan pesisir pantai Pasar Baru yang asri dan menenangkan, kami terus berupaya menjadikan MIN 5 Pesisir Selatan sebagai rumah kedua yang aman dan menyenangkan bagi anak-anak.'
         ],
         visi: 'Terwujudnya madrasah yang unggul dalam prestasi, berakhlak karimah, ramah anak, dan berwawasan lingkungan pesisir.',
         misi: 'Menyelenggarakan pembelajaran aktif-kreatif, membiasakan ibadah harian, memperkuat literasi & numerasi, serta membina kemandirian melalui ekstrakurikuler.',
-        ppdbNote: 'Gratis tanpa dipungut biaya pendaftaran. Klik tombol di bawah untuk mengisi formulir pendaftaran awal secara daring.',
-        ppdbUrl: 'https://forms.google.com',
-        waNumber: '6281200000000',
-        address: 'Jl. Raya Pasar Baru, Kecamatan Bayang, Kabupaten Pesisir Selatan, Sumatera Barat',
-        hours: 'Senin – Sabtu: 07.30 – 13.30 WIB',
-        email: 'MIN5Pessel@gmail.com'
+        ppdbNote: 'Gratis tanpa dipungut biaya pendaftaran.', ppdbUrl: 'https://forms.google.com', waNumber: '6281200000000',
+        address: 'Jl. Raya Pasar Baru, Kecamatan Bayang, Kabupaten Pesisir Selatan, Sumatera Barat', hours: 'Senin – Sabtu: 07.30 – 13.30 WIB', email: 'MIN5Pessel@gmail.com'
       },
       stats: [
         { id: 's1', value: '32', label: 'Guru & Tenaga Kependidikan', linkText: 'Lihat Daftar →', target: '#direktori' },
-        { id: 's2', value: '287', label: 'Peserta Didik Aktif (14 Rombel)', linkText: 'Lihat Daftar →', target: '#direktori' },
+        { id: 's2', value: String(ALL_STUDENTS.length), label: 'Peserta Didik Terdata (14 Rombel)', linkText: 'Lihat Daftar →', target: '#direktori' },
         { id: 's3', value: 'A', label: 'Akreditasi Madrasah', linkText: '', target: '#profil' },
         { id: 's4', value: '6+', label: 'Program & Ekstrakurikuler', linkText: '', target: '#program' }
       ],
@@ -343,41 +388,37 @@
         { id: 'p3', title: 'Seni, Musik & Budaya', desc: 'Pengembangan bakat seni suara, pianika, drumband/lira, serta kreativitas drama dan film pendek bertema ramah anak.' },
         { id: 'p4', title: 'Literasi & Olimpiade', desc: 'Bimbingan intensif literasi, numerasi, dan persiapan kompetisi seperti Olimpiade Madrasah Indonesia (OMI).' }
       ],
-      teachers: [
-        { id: 't1', name: 'Irhamur Kudra, S.Ag', status: 'PNS', rank: 'IV.A', nip: '197207182007011021', nuptk: '5543750652300053', nrg: '021790927011', npk: '4725820021008' },
-        { id: 't2', name: 'Erlinda, S.Pd.I', status: 'PNS', rank: 'IV.B', nip: '197103131996032001', nuptk: '0645749652300022', nrg: '080282145565', npk: '4711130023042' },
-        { id: 't3', name: 'Eliwarti, S.Pd.I', status: 'PNS', rank: 'IV.B', nip: '197112141998022001', nuptk: '8546749651210073', nrg: '120282124084', npk: '2715340012098' },
-        { id: 't4', name: 'Marsuri, S.Pd.I', status: 'PNS', rank: 'IV.B', nip: '197403252005012003', nuptk: '1657752654200022', nrg: '122372474007', npk: '4750220015018' }
-      ],
-      students: [
-        { id: 'st1', name: 'Contoh Peserta Didik 1', nisn: '0151234567', rombel: 'Kelas 4.A', status: 'Aktif' },
-        { id: 'st2', name: 'Contoh Peserta Didik 2', nisn: '0147654321', rombel: 'Kelas 5.B', status: 'Aktif' }
-      ],
+      teachers: EXCEL_TEACHERS,
+      students: ALL_STUDENTS,
       news: [
         { id: 'n1', tag: 'Pengumuman', date: 'Desember 2026', title: 'Jadwal Asesmen Sumatif Akhir Semester Ganjil 2026/2027', body: 'Kepada seluruh orang tua/wali murid, pelaksanaan Asesmen Sumatif Akhir Semester Ganjil dimulai pada minggu pertama Desember.' },
         { id: 'n2', tag: 'Kepramukaan', date: 'November 2026', title: 'Latihan Pioneering & PBB Gudep 02.077 – 02.078', body: 'Siswa kelas 4 hingga kelas 6 antusias mengikuti praktik jembatan darurat dan latihan PBB di halaman madrasah.' },
         { id: 'n3', tag: 'Madrasah Ramah Anak', date: 'Oktober 2026', title: 'Gerakan Lingkungan Bersih & Madrasah Anti-Perundungan', body: 'MIN 5 Pesisir Selatan terus menggalakkan budaya saling menyayangi dan menjaga kebersihan kawasan pesisir.' }
       ],
       gallery: [
-        { id: 'g1', caption: 'Kegiatan Belajar & Makan Bergizi Siswa', url: 'guru-hero.jpg' },
-        { id: 'g2', caption: 'Pramuka Gudep 02.077 – 02.078 (GEMPRA)', url: 'guru-hero.jpg' },
-        { id: 'g3', caption: 'Majelis Guru & Tenaga Kependidikan', url: 'guru-hero.jpg' }
+        { id: 'g1', mediaType: 'Foto Kegiatan', caption: 'Kegiatan Belajar & Makan Bergizi Siswa', url: 'guru-hero.jpg' },
+        { id: 'g2', mediaType: 'Foto Kegiatan', caption: 'Pramuka Gudep 02.077 – 02.078 (GEMPRA)', url: 'guru-hero.jpg' },
+        { id: 'g3', mediaType: 'Foto Kegiatan', caption: 'Majelis Guru & Tenaga Kependidikan', url: 'guru-hero.jpg' }
       ]
     };
 
     let state = loadState();
     let currentDirTab = 'guru';
-    let currentAdminTab = 'profil';
+    let currentAdminTab = 'galeri';
+    let editingContext = null;
 
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return structuredClone(DEFAULT_DATA);
-        const parsed = JSON.parse(raw);
-        return { ...DEFAULT_DATA, ...parsed, school: { ...DEFAULT_DATA.school, ...(parsed.school || {}) } };
-      } catch {
-        return structuredClone(DEFAULT_DATA);
-      }
+        const p = JSON.parse(raw);
+        return {
+          ...DEFAULT_DATA, ...p,
+          school: { ...DEFAULT_DATA.school, ...(p.school || {}) },
+          teachers: Array.isArray(p.teachers) && p.teachers.length ? p.teachers : EXCEL_TEACHERS,
+          students: Array.isArray(p.students) && p.students.length ? p.students : ALL_STUDENTS
+        };
+      } catch { return structuredClone(DEFAULT_DATA); }
     }
     function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); renderAll(); }
     function isAdminLoggedIn() { return sessionStorage.getItem(AUTH_KEY) === '1'; }
@@ -387,12 +428,10 @@
       document.getElementById('navSchoolName').textContent = s.name;
       document.getElementById('navSubName').textContent = s.subName;
       applySmartImage(document.getElementById('navLogo'), 'logo-min5.png', ['assets/logo-min5.png']);
-
       document.getElementById('heroBadge').textContent = s.badge;
       document.getElementById('heroTitle').textContent = s.heroTitle;
       document.getElementById('heroDesc').textContent = s.heroDesc;
       applySmartImage(document.getElementById('heroPhoto'), s.heroPhoto, ['guru-hero.jpg', 'assets/guru-hero.jpg']);
-
       applySmartImage(document.getElementById('kepsekPhoto'), s.kepsekPhoto, ['kepsek.jpg', 'assets/kepsek.jpg']);
       document.getElementById('kepsekName').textContent = s.kepsekName;
       document.getElementById('kepsekNipMasked').textContent = (state.maskSensitivePublic && !isAdminLoggedIn()) ? maskLastThree(s.kepsekNip) : s.kepsekNip;
@@ -400,13 +439,11 @@
       document.getElementById('sambutanBody').innerHTML = (s.sambutanParagraphs || []).map(p => `<p>${escapeHtml(p)}</p>`).join('');
       document.getElementById('visiText').textContent = s.visi;
       document.getElementById('misiText').textContent = s.misi;
-
       document.getElementById('ppdbNote').textContent = s.ppdbNote;
       document.getElementById('ppdbFormLink').href = s.ppdbUrl;
       const waHref = `https://wa.me/${s.waNumber.replace(/\D/g, '')}`;
       document.getElementById('ppdbWaLink').href = waHref;
       document.getElementById('footerWaLink').href = waHref;
-
       document.getElementById('contactAddress').textContent = s.address;
       document.getElementById('contactHours').textContent = s.hours;
       document.getElementById('contactEmail').textContent = s.email;
@@ -460,7 +497,7 @@
       document.getElementById('tabSiswa').className = tab === 'siswa' ? 'px-4 py-2.5 rounded-xl bg-rose-700 text-white text-sm font-bold' : 'px-4 py-2.5 rounded-xl bg-white border border-rose-300 text-rose-800 text-sm font-bold';
       const filter = document.getElementById('dirFilter');
       filter.innerHTML = tab === 'guru'
-        ? '<option value="">Semua Status Kepegawaian</option><option value="PNS">PNS</option><option value="PPPK">PPPK</option><option value="Honorer">Honorer</option>'
+        ? '<option value="">Semua Status Kepegawaian</option><option value="PNS">PNS</option><option value="PPPK">PPPK</option><option value="GTK">GTK</option>'
         : '<option value="">Semua Rombel</option>' + [...new Set(state.students.map(x => x.rombel))].map(r => `<option value="${escapeAttr(r)}">${escapeHtml(r)}</option>`).join('');
       renderDirectory();
     }
@@ -487,15 +524,15 @@
           </tr>
         `).join('') || `<tr><td colspan="8" class="py-8 text-center text-slate-500">Tidak ada data guru.</td></tr>`;
       } else {
-        document.getElementById('dirThead').innerHTML = `<tr><th class="py-3.5 px-4">No</th><th class="py-3.5 px-4">Nama Peserta Didik</th><th class="py-3.5 px-4">NISN</th><th class="py-3.5 px-4">Rombel</th><th class="py-3.5 px-4">Status</th></tr>`;
+        document.getElementById('dirThead').innerHTML = `<tr><th class="py-3.5 px-4">No</th><th class="py-3.5 px-4">Rombel</th><th class="py-3.5 px-4">NIS</th><th class="py-3.5 px-4">NISN</th><th class="py-3.5 px-4">Status</th></tr>`;
         const rows = state.students.filter(s => (!f || s.rombel === f) && (!q || JSON.stringify(s).toLowerCase().includes(q)));
         document.getElementById('dirCountBadge').textContent = `Menampilkan ${rows.length} dari ${state.students.length} data`;
         document.getElementById('dirTbody').innerHTML = rows.map((s, i) => `
           <tr class="hover:bg-rose-50/40">
             <td class="py-3 px-4">${i + 1}</td>
-            <td class="py-3 px-4 font-semibold text-slate-900">${escapeHtml(s.name)}</td>
+            <td class="py-3 px-4 font-semibold text-slate-900">${escapeHtml(s.rombel)}</td>
+            <td class="py-3 px-4 font-mono text-xs">${escapeHtml(mask ? maskLastThree(s.nis) : s.nis)}</td>
             <td class="py-3 px-4 font-mono text-xs">${escapeHtml(mask ? maskLastThree(s.nisn) : s.nisn)}</td>
-            <td class="py-3 px-4">${escapeHtml(s.rombel)}</td>
             <td class="py-3 px-4"><span class="px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-800 text-xs font-bold">${escapeHtml(s.status)}</span></td>
           </tr>
         `).join('') || `<tr><td colspan="5" class="py-8 text-center text-slate-500">Tidak ada data siswa.</td></tr>`;
@@ -503,94 +540,242 @@
     }
 
     function openAdminModal() { document.getElementById('adminModal').classList.remove('hidden'); syncAdminView(); }
-    function openAdminTab(tab) { currentAdminTab = tab; openAdminModal(); }
+    function openAdminTab(tab, mode = null) { currentAdminTab = tab; editingContext = mode === 'add' ? 'new' : null; openAdminModal(); }
     function closeAdminModal() { document.getElementById('adminModal').classList.add('hidden'); }
     function loginAdmin() {
-      const u = document.getElementById('loginUser').value.trim();
-      const p = document.getElementById('loginPass').value;
-      if (u === state.creds.user && p === state.creds.pass) { sessionStorage.setItem(AUTH_KEY, '1'); syncAdminView(); renderAll(); }
-      else alert('Username atau password salah.');
+      if (loginUser.value.trim() === state.creds.user && loginPass.value === state.creds.pass) {
+        sessionStorage.setItem(AUTH_KEY, '1'); syncAdminView(); renderAll();
+      } else alert('Username atau password salah.');
     }
-    function logoutAdmin() { sessionStorage.removeItem(AUTH_KEY); syncAdminView(); renderAll(); }
+    function logoutAdmin() { sessionStorage.removeItem(AUTH_KEY); editingContext = null; syncAdminView(); renderAll(); }
     function syncAdminView() {
       const logged = isAdminLoggedIn();
-      document.getElementById('adminLoginBox').classList.toggle('hidden', logged);
-      document.getElementById('adminDashBox').classList.toggle('hidden', !logged);
+      adminLoginBox.classList.toggle('hidden', logged);
+      adminDashBox.classList.toggle('hidden', !logged);
+      headerLogoutBtn.classList.toggle('hidden', !logged);
       if (logged) renderAdminTabs();
     }
 
-    const ADMIN_SECTIONS = [['profil','Profil & Kepsek'],['stats','Statistik'],['program','Program'],['guru','Guru'],['siswa','Siswa'],['berita','Berita'],['galeri','Galeri'],['ppdb','PPDB & Kontak'],['keamanan','Akun & Privasi']];
+    const ADMIN_SECTIONS = [
+      ['galeri', () => `Galeri (${state.gallery.length})`],
+      ['berita', () => `Pengumuman & Berita (${state.news.length})`],
+      ['guru', () => `Guru (${state.teachers.length})`],
+      ['siswa', () => `Siswa (${state.students.length})`],
+      ['profil', () => 'Profil & Kepsek'],
+      ['program', () => 'Program'],
+      ['stats', () => 'Statistik'],
+      ['ppdb', () => 'PPDB & Kontak'],
+      ['keamanan', () => 'Akun']
+    ];
+
     function renderAdminTabs() {
-      document.getElementById('adminTabs').innerHTML = ADMIN_SECTIONS.map(([k, l]) => `<button onclick="currentAdminTab='${k}';renderAdminTabs();" class="px-3 py-1.5 rounded-lg ${currentAdminTab===k?'bg-rose-700 text-white':'bg-white text-slate-700 border border-slate-300'}">${l}</button>`).join('');
+      adminTabs.innerHTML = ADMIN_SECTIONS.map(([k, lbl]) => `
+        <button onclick="currentAdminTab='${k}';editingContext=null;renderAdminTabs();" class="px-3.5 py-2 rounded-xl ${currentAdminTab===k?'bg-emerald-50 text-emerald-800 border-b-2 border-emerald-700':'text-slate-600 hover:bg-slate-100'}">${lbl()}</button>
+      `).join('');
       renderAdminContent();
     }
 
-    function renderAdminContent() {
-      const box = document.getElementById('adminContent');
-      const s = state.school;
-      if (currentAdminTab === 'profil') {
-        box.innerHTML = `
-          <div class="grid md:grid-cols-2 gap-4">
-            <label class="text-xs font-bold">Judul Hero<input id="fHeroTitle" value="${escapeAttr(s.heroTitle)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold">Path Foto Majelis Guru<input id="fHeroPhoto" value="${escapeAttr(s.heroPhoto)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold">Nama Kepala Madrasah<input id="fKepsekName" value="${escapeAttr(s.kepsekName)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold">NIP Kepala Madrasah<input id="fKepsekNip" value="${escapeAttr(s.kepsekNip)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold md:col-span-2">Path Foto Kepala Madrasah<input id="fKepsekPhoto" value="${escapeAttr(s.kepsekPhoto)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold md:col-span-2">Sambutan (1 paragraf/baris)<textarea id="fSambutan" rows="4" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal">${escapeHtml((s.sambutanParagraphs||[]).join('\n'))}</textarea></label>
-            <label class="text-xs font-bold">Visi<textarea id="fVisi" rows="2" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal">${escapeHtml(s.visi)}</textarea></label>
-            <label class="text-xs font-bold">Misi<textarea id="fMisi" rows="2" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal">${escapeHtml(s.misi)}</textarea></label>
-          </div>
-          <button onclick="saveProfilAdmin()" class="px-5 py-2.5 rounded-xl bg-rose-700 text-white text-sm font-bold">Simpan Profil</button>`;
-      } else if (currentAdminTab === 'ppdb') {
-        box.innerHTML = `
-          <div class="grid md:grid-cols-2 gap-4">
-            <label class="text-xs font-bold">Link PPDB<input id="fPpdbUrl" value="${escapeAttr(s.ppdbUrl)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold">WhatsApp (628...)<input id="fWa" value="${escapeAttr(s.waNumber)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold">Alamat<input id="fAddr" value="${escapeAttr(s.address)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold">Email<input id="fEmail" value="${escapeAttr(s.email)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-          </div>
-          <button onclick="savePpdbAdmin()" class="px-5 py-2.5 rounded-xl bg-rose-700 text-white text-sm font-bold">Simpan PPDB &amp; Kontak</button>`;
-      } else if (currentAdminTab === 'keamanan') {
-        box.innerHTML = `
-          <div class="space-y-4 max-w-md">
-            <label class="flex items-center gap-2 text-sm font-semibold"><input id="fMaskPub" type="checkbox" ${state.maskSensitivePublic ? 'checked' : ''}>Samarkan 3 digit terakhir (xxx) pada tampilan publik</label>
-            <label class="text-xs font-bold block">Username Admin<input id="fUser" value="${escapeAttr(state.creds.user)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <label class="text-xs font-bold block">Password Baru<input id="fPass" type="password" value="${escapeAttr(state.creds.pass)}" class="mt-1 w-full px-3 py-2 rounded-lg border text-sm font-normal"></label>
-            <button onclick="saveSecurityAdmin()" class="px-5 py-2.5 rounded-xl bg-rose-700 text-white text-sm font-bold">Simpan Akun &amp; Privasi</button>
-          </div>`;
-      } else {
-        const map = { stats:'stats', program:'programs', guru:'teachers', siswa:'students', berita:'news', galeri:'gallery' };
-        const arrKey = map[currentAdminTab];
-        const list = state[arrKey];
-        box.innerHTML = `
-          <div class="flex justify-between items-center"><h4 class="font-bold">Kelola ${currentAdminTab.toUpperCase()} (${list.length})</h4><button onclick="addItem('${arrKey}')" class="px-4 py-2 rounded-xl bg-rose-700 text-white text-xs font-bold">+ Tambah Data</button></div>
-          <div class="space-y-2.5">${list.map((item, idx) => `
-            <div class="p-3.5 rounded-xl border border-slate-200 flex flex-wrap items-center justify-between gap-3">
-              <div class="text-sm"><span class="font-bold">${escapeHtml(item.name || item.title || item.label || item.caption)}</span><span class="text-xs text-slate-500 ml-2">${escapeHtml(item.nip ? 'NIP: ' + maskLastThree(item.nip) : item.rombel || item.date || item.value || '')}</span></div>
-              <div class="flex gap-2">
-                <button onclick="editItem('${arrKey}', ${idx})" class="px-3 py-1.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">Edit</button>
-                <button onclick="deleteItem('${arrKey}', ${idx})" class="px-3 py-1.5 rounded-lg bg-rose-100 text-rose-800 text-xs font-bold">Hapus</button>
-              </div>
-            </div>`).join('')}</div>`;
-      }
+    function compressImageFile(file, cb) {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 900;
+          const scale = Math.min(1, maxW / img.width);
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+          cb(canvas.toDataURL('image/jpeg', 0.8));
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
     }
 
-    function addItem(arrKey) {
-      const tpl = {
-        stats: { id: 'id_' + Date.now(), value: '0', label: 'Indikator Baru', linkText: '', target: '#beranda' },
-        programs: { id: 'id_' + Date.now(), title: 'Program Baru', desc: 'Deskripsi program madrasah.' },
-        teachers: { id: 'id_' + Date.now(), name: 'Nama Guru Baru', status: 'PNS', rank: 'III.A', nip: '198001012020011001', nuptk: '0000000000000000', nrg: '000000000000', npk: '0000000000000' },
-        students: { id: 'id_' + Date.now(), name: 'Nama Siswa Baru', nisn: '0150000000', rombel: 'Kelas 1.A', status: 'Aktif' },
-        news: { id: 'id_' + Date.now(), tag: 'Pengumuman', date: 'Desember 2026', title: 'Judul Berita Baru', body: 'Isi pengumuman madrasah.' },
-        gallery: { id: 'id_' + Date.now(), caption: 'Keterangan Foto Baru', url: 'guru-hero.jpg' }
-      };
-      state[arrKey].unshift(tpl[arrKey]); saveState(); renderAdminContent();
+    function renderAdminContent() {
+      const box = adminContent;
+      const s = state.school;
+      if (editingContext) { renderItemFormModal(box); return; }
+
+      if (currentAdminTab === 'profil') {
+        box.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
+            <h4 class="font-bold text-slate-900">Profil Madrasah &amp; Sambutan Kepala Madrasah</h4>
+            <div class="grid md:grid-cols-2 gap-4">
+              <label class="text-xs font-bold">Judul Hero<input id="fHeroTitle" value="${escapeAttr(s.heroTitle)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold">Path / URL Foto Majelis Guru<input id="fHeroPhoto" value="${escapeAttr(s.heroPhoto)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold">Nama Kepala Madrasah<input id="fKepsekName" value="${escapeAttr(s.kepsekName)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold">NIP Kepala Madrasah<input id="fKepsekNip" value="${escapeAttr(s.kepsekNip)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold md:col-span-2">Path / URL Foto Kepala Madrasah<input id="fKepsekPhoto" value="${escapeAttr(s.kepsekPhoto)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold md:col-span-2">Sambutan (1 paragraf/baris)<textarea id="fSambutan" rows="3" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal">${escapeHtml((s.sambutanParagraphs||[]).join('\n'))}</textarea></label>
+              <label class="text-xs font-bold">Visi<textarea id="fVisi" rows="2" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal">${escapeHtml(s.visi)}</textarea></label>
+              <label class="text-xs font-bold">Misi<textarea id="fMisi" rows="2" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal">${escapeHtml(s.misi)}</textarea></label>
+            </div>
+            <button onclick="saveProfilAdmin()" class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold">Simpan Profil</button>
+          </div>`;
+        return;
+      }
+      if (currentAdminTab === 'ppdb') {
+        box.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
+            <h4 class="font-bold text-slate-900">Pengaturan PPDB &amp; Kontak</h4>
+            <div class="grid md:grid-cols-2 gap-4">
+              <label class="text-xs font-bold">Link PPDB<input id="fPpdbUrl" value="${escapeAttr(s.ppdbUrl)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold">WhatsApp (628...)<input id="fWa" value="${escapeAttr(s.waNumber)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold">Alamat<input id="fAddr" value="${escapeAttr(s.address)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+              <label class="text-xs font-bold">Email<input id="fEmail" value="${escapeAttr(s.email)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+            </div>
+            <button onclick="savePpdbAdmin()" class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold">Simpan PPDB &amp; Kontak</button>
+          </div>`;
+        return;
+      }
+      if (currentAdminTab === 'keamanan') {
+        box.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-4 max-w-md">
+            <label class="flex items-center gap-2 text-sm font-semibold"><input id="fMaskPub" type="checkbox" ${state.maskSensitivePublic ? 'checked' : ''}>Samarkan 3 digit terakhir (xxx) pada tampilan publik</label>
+            <label class="text-xs font-bold block">Username Admin<input id="fUser" value="${escapeAttr(state.creds.user)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold block">Password Baru<input id="fPass" type="password" value="${escapeAttr(state.creds.pass)}" class="mt-1 w-full px-3 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <button onclick="saveSecurityAdmin()" class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold">Simpan Akun &amp; Privasi</button>
+          </div>`;
+        return;
+      }
+
+      const map = { stats:'stats', program:'programs', guru:'teachers', siswa:'students', berita:'news', galeri:'gallery' };
+      const arrKey = map[currentAdminTab];
+      const list = state[arrKey];
+      box.innerHTML = `
+        <div class="flex justify-between items-center">
+          <h4 class="font-bold text-slate-900">Kelola ${currentAdminTab.toUpperCase()} (${list.length})</h4>
+          <button onclick="editingContext='new';renderAdminContent();" class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold">+ Tambah Data</button>
+        </div>
+        <div class="space-y-2.5">
+          ${list.slice(0, 300).map((item, idx) => `
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+              <div class="text-sm">
+                <span class="font-bold text-slate-900">${escapeHtml(item.name || item.title || item.label || item.caption || (item.rombel + ' — NIS ' + maskLastThree(item.nis)))}</span>
+                <span class="text-xs text-slate-500 ml-2">${escapeHtml(item.nip ? 'NIP: ' + maskLastThree(item.nip) : item.nisn ? 'NISN: ' + maskLastThree(item.nisn) : item.date || item.value || '')}</span>
+              </div>
+              <div class="flex gap-2">
+                <button onclick="editingContext={arrKey:'${arrKey}',idx:${idx}};renderAdminContent();" class="px-3 py-1.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">Edit</button>
+                <button onclick="deleteItem('${arrKey}', ${idx})" class="px-3 py-1.5 rounded-lg bg-rose-100 text-rose-800 text-xs font-bold">Hapus</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>`;
     }
-    function editItem(arrKey, idx) {
-      const updated = prompt('Edit data JSON:', JSON.stringify(state[arrKey][idx], null, 2));
-      if (!updated) return;
-      try { state[arrKey][idx] = JSON.parse(updated); saveState(); renderAdminContent(); } catch { alert('JSON tidak valid.'); }
+
+    function renderItemFormModal(box) {
+      const map = { stats:'stats', program:'programs', guru:'teachers', siswa:'students', berita:'news', galeri:'gallery' };
+      const arrKey = editingContext === 'new' ? map[currentAdminTab] : editingContext.arrKey;
+      const isNew = editingContext === 'new';
+      const item = isNew ? {} : state[arrKey][editingContext.idx];
+
+      let fieldsHtml = '';
+      if (arrKey === 'gallery') {
+        fieldsHtml = `
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="text-xs font-bold uppercase text-slate-600">Jenis Media
+              <select id="fmMediaType" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-normal bg-white">
+                <option ${(item.mediaType||'Foto Kegiatan')==='Foto Kegiatan'?'selected':''}>Foto Kegiatan (Upload dari HP/PC)</option>
+                <option ${item.mediaType==='Dokumentasi Video'?'selected':''}>Dokumentasi Video</option>
+              </select>
+            </label>
+            <label class="text-xs font-bold uppercase text-slate-600">Judul / Keterangan Kegiatan
+              <input id="fmCaption" value="${escapeAttr(item.caption||'')}" placeholder="Contoh: Upacara Bendera & Pelantikan Pramuka" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-normal">
+            </label>
+          </div>
+          <div class="p-5 rounded-2xl border border-emerald-200 bg-emerald-50/40 space-y-3">
+            <div class="text-xs font-bold text-slate-700">Pilih File Foto (JPG / PNG / WEBP) atau URL/Path</div>
+            <div class="flex flex-wrap items-center gap-3">
+              <label class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold cursor-pointer">
+                Pilih File <input id="fmFile" type="file" accept="image/*" onchange="handleFormImageUpload(event)" class="hidden">
+              </label>
+              <input id="fmUrl" value="${escapeAttr(item.url||'guru-hero.jpg')}" class="flex-1 min-w-[220px] px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+            </div>
+          </div>`;
+      } else if (arrKey === 'news') {
+        fieldsHtml = `
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="text-xs font-bold uppercase text-slate-600">Kategori<input id="fmTag" value="${escapeAttr(item.tag||'Pengumuman')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">Tanggal / Bulan<input id="fmDate" value="${escapeAttr(item.date||'Desember 2026')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600 md:col-span-2">Judul Berita<input id="fmTitle" value="${escapeAttr(item.title||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600 md:col-span-2">Isi Pengumuman<textarea id="fmBody" rows="4" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal">${escapeHtml(item.body||'')}</textarea></label>
+          </div>`;
+      } else if (arrKey === 'teachers') {
+        fieldsHtml = `
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="text-xs font-bold uppercase text-slate-600">Nama Lengkap<input id="fmName" value="${escapeAttr(item.name||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">Status<input id="fmStatus" value="${escapeAttr(item.status||'PNS')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">Pangkat/Gol<input id="fmRank" value="${escapeAttr(item.rank||'III.A')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">NIP<input id="fmNip" value="${escapeAttr(item.nip||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">NUPTK<input id="fmNuptk" value="${escapeAttr(item.nuptk||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">NRG<input id="fmNrg" value="${escapeAttr(item.nrg||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">NPK<input id="fmNpk" value="${escapeAttr(item.npk||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+          </div>`;
+      } else if (arrKey === 'students') {
+        fieldsHtml = `
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="text-xs font-bold uppercase text-slate-600">Rombel<input id="fmRombel" value="${escapeAttr(item.rombel||'Kelas 1.AX')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">No Urut<input id="fmNo" value="${escapeAttr(item.no||'1')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">NIS<input id="fmNis" value="${escapeAttr(item.nis||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">NISN<input id="fmNisn" value="${escapeAttr(item.nisn||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+          </div>`;
+      } else if (arrKey === 'programs') {
+        fieldsHtml = `
+          <div class="space-y-4">
+            <label class="text-xs font-bold uppercase text-slate-600 block">Nama Program<input id="fmTitle" value="${escapeAttr(item.title||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600 block">Deskripsi<textarea id="fmDesc" rows="3" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal">${escapeHtml(item.desc||'')}</textarea></label>
+          </div>`;
+      } else {
+        fieldsHtml = `
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="text-xs font-bold uppercase text-slate-600">Nilai Statistik<input id="fmValue" value="${escapeAttr(item.value||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+            <label class="text-xs font-bold uppercase text-slate-600">Label<input id="fmLabel" value="${escapeAttr(item.label||'')}" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl border text-sm font-normal"></label>
+          </div>`;
+      }
+
+      box.innerHTML = `
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-5">
+          <div class="flex items-center justify-between">
+            <h4 class="font-bold text-lg text-slate-900">${isNew ? 'Tambah Data Baru' : 'Edit Data'} — ${currentAdminTab.toUpperCase()}</h4>
+            <button onclick="editingContext=null;renderAdminContent();" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">← Kembali ke Daftar</button>
+          </div>
+          ${fieldsHtml}
+          <div class="flex justify-end gap-3 pt-2">
+            <button onclick="editingContext=null;renderAdminContent();" class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold">Batal</button>
+            <button onclick="submitItemForm('${arrKey}', ${isNew ? -1 : editingContext.idx})" class="px-6 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold">+ Simpan &amp; Terbitkan</button>
+          </div>
+        </div>`;
     }
+
+    function handleFormImageUpload(ev) {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      compressImageFile(file, dataUrl => { fmUrl.value = dataUrl; });
+    }
+
+    function submitItemForm(arrKey, idx) {
+      const prev = idx >= 0 ? state[arrKey][idx] : { id: 'id_' + Date.now() };
+      let next = { ...prev };
+      if (arrKey === 'gallery') {
+        next.mediaType = fmMediaType.value; next.caption = fmCaption.value.trim() || 'Dokumentasi Madrasah'; next.url = fmUrl.value.trim() || 'guru-hero.jpg';
+      } else if (arrKey === 'news') {
+        next.tag = fmTag.value.trim() || 'Pengumuman'; next.date = fmDate.value.trim() || 'Desember 2026'; next.title = fmTitle.value.trim() || 'Berita Madrasah'; next.body = fmBody.value.trim() || '';
+      } else if (arrKey === 'teachers') {
+        next.name = fmName.value.trim() || 'Guru Baru'; next.status = fmStatus.value.trim() || 'PNS'; next.rank = fmRank.value.trim() || 'III.A';
+        next.nip = fmNip.value.trim(); next.nuptk = fmNuptk.value.trim(); next.nrg = fmNrg.value.trim(); next.npk = fmNpk.value.trim();
+      } else if (arrKey === 'students') {
+        next.rombel = fmRombel.value.trim() || 'Kelas 1.AX'; next.no = fmNo.value.trim() || '1'; next.nis = fmNis.value.trim(); next.nisn = fmNisn.value.trim(); next.status = 'Aktif';
+      } else if (arrKey === 'programs') {
+        next.title = fmTitle.value.trim() || 'Program Baru'; next.desc = fmDesc.value.trim() || '';
+      } else {
+        next.value = fmValue.value.trim() || '0'; next.label = fmLabel.value.trim() || 'Indikator';
+      }
+      if (idx >= 0) state[arrKey][idx] = next; else state[arrKey].unshift(next);
+      editingContext = null; saveState(); renderAdminContent();
+    }
+
     function deleteItem(arrKey, idx) { if (!confirm('Hapus data ini?')) return; state[arrKey].splice(idx, 1); saveState(); renderAdminContent(); }
     function saveProfilAdmin() {
       state.school.heroTitle = fHeroTitle.value; state.school.heroPhoto = fHeroPhoto.value; state.school.kepsekName = fKepsekName.value;
@@ -602,7 +787,7 @@
     function saveSecurityAdmin() { state.maskSensitivePublic = fMaskPub.checked; state.creds.user = fUser.value.trim() || 'admin'; state.creds.pass = fPass.value || 'min5pessel2026'; saveState(); alert('Akun & Privasi tersimpan.'); }
     function exportJson() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' })); a.download = 'backup-min5-pessel-2026.json'; a.click(); }
     function importJson(ev) { const f = ev.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { try { state = JSON.parse(r.result); saveState(); renderAdminContent(); } catch { alert('JSON tidak valid.'); } }; r.readAsText(f); }
-    function resetDefaultData() { if (!confirm('Reset data ke awal?')) return; localStorage.removeItem('min5_pessel_portal_v1'); state = structuredClone(DEFAULT_DATA); saveState(); renderAdminContent(); }
+    function resetDefaultData() { if (!confirm('Reset data ke awal?')) return; localStorage.removeItem(STORAGE_KEY); state = structuredClone(DEFAULT_DATA); saveState(); renderAdminContent(); }
     function escapeHtml(str) { return String(str ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m])); }
     function escapeAttr(str) { return escapeHtml(str); }
 
